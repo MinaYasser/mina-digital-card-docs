@@ -1,8 +1,9 @@
 # Mina Yasser — Executive Digital Business Card (`mina.minovaenterprise.com`)
 
-> التوثيق العام الرسمي لمشروع **كارت الأعمال الرقمي (Digital Business Card)** الخاص بـ **مينا ياسر (Mina Yasser)** — الرئيس التنفيذي لشركة **Minova Enterprise**، ويشرح فكرة الموقع ومميزاته وهيكلية الـ **SEO** ومعاينة السوشيال ميديا والبنية التشغيلية مع لقطات حية من الواجهة (بدون الكود المصدري الموجود في المستودع الخاص).
+> التوثيق العام الرسمي لمشروع **كارت الأعمال الرقمي (Digital Business Card)** الخاص بـ **مينا ياسر (Mina Yasser)** — الرئيس التنفيذي لشركة **[Minova Enterprise](https://minovaenterprise.com/)**، والمصمم والمطوَّر بالكامل بواسطة **[Minova Enterprise](https://minovaenterprise.com/)** (`https://minovaenterprise.com/`). يشرح التوثيق فكرة الموقع ومميزاته وهيكلية الـ **SEO** ومعاينة السوشيال ميديا والبنية التشغيلية مع لقطات حية من الواجهة (بدون الكود المصدري الموجود في المستودع الخاص).
 
-[![Live Site](https://img.shields.io/badge/Live-mina.minovaenterprise.com-0b57d0?style=flat-square)](https://mina.minovaenterprise.com)
+[![Built by Minova Enterprise](https://img.shields.io/badge/Built%20by-Minova%20Enterprise-0b57d0?style=flat-square)](https://minovaenterprise.com/)
+[![Live Site](https://img.shields.io/badge/Live-mina.minovaenterprise.com-0284c7?style=flat-square)](https://mina.minovaenterprise.com)
 [![Stack](https://img.shields.io/badge/Frontend-HTML5%20%7C%20CSS3%20%7C%20Vanilla%20JS-0284c7?style=flat-square)](#المعمارية-التقنية)
 [![Deploy](https://img.shields.io/badge/Deploy-Docker%20%2B%20Nginx%20Alpine-2496ED?style=flat-square)](#البنية-التشغيلية-والنشر)
 [![Bilingual](https://img.shields.io/badge/Languages-English%20LTR%20%7C%20العربية%20RTL-16a34a?style=flat-square)](#المميزات-الرئيسية)
@@ -12,8 +13,9 @@
 
 ## ما هو هذا المشروع؟
 
-**Mina Digital Card** هو موقع شخصي خفيف ومصمم بمفهوم **Mobile-First** يعمل كبطاقة أعمال رقمية تفاعلية (`Digital Business Card / vCard`) على الدومين الفرعي:
+**Mina Digital Card** هو موقع شخصي خفيف ومصمم بمفهوم **Mobile-First** يعمل كبطاقة أعمال رقمية تفاعلية (`Digital Business Card / vCard`) من تصميم وتطوير **[Minova Enterprise](https://minovaenterprise.com/)** على الدومين الفرعي:
 - **الرابط المباشر:** `https://mina.minovaenterprise.com`
+- **الشركة المطوِّرة:** **[Minova Enterprise](https://minovaenterprise.com/)** (`https://minovaenterprise.com/`)
 
 الفكرة الأساسية هي استبدال الكارت الورقي التقليدي بصفحة سريعة التحميل (`Zero-Build Static`) تُمكّن أي عميل أو شريك عمل (سواء عبر مسح الـ **QR Code** أو فتح الرابط من **واتساب / فيسبوك / لينكدإن / البحث في جوجل**) من:
 1. التعرّف على الهوية المهنية الكاملة (**Mina Yasser — CEO at Minova Enterprise • Suez, Egypt**).
@@ -69,7 +71,8 @@
    - صورة مخصصة بمقاس **`1200×630`** وبحجم مضغوط (**~75 KB** بصيغة JPEG)، وهو ما يضمن تجاوز حد واتساب (~300 KB) وظهور **الصورة الشخصية + الاسم + صفة Digital Card** بوضوح في **WhatsApp** و **Facebook** و **Messenger** و **LinkedIn** و **Telegram** و **X**.
    - وسوم كاملة تشمل: `og:type="profile"`، `og:title`، `og:description`، `og:image:secure_url`، `og:image:width/height`، `og:locale` (`en_US` / `ar_EG`)، ووسوم `profile:*` و `twitter:card="summary_large_image"`.
 2. **البيانات المنظمة لمحركات البحث (`Schema.org JSON-LD`):**
-   - رسم بياني متكامل (`@graph`) يربط `WebSite` و `ProfilePage` و `Person` (مع `alternateName: "مينا ياسر"` لربط البحث العربي والإنجليزي، وربط `Organization` لـ **Minova Enterprise**، والصورة الشخصية، والهاتف، والبريد، والموقع الجغرافي).
+   - رسم بياني متكامل (`@graph`) يربط `Organization` (**[Minova Enterprise](https://minovaenterprise.com/)**) بوصفها الجهة المنشئة والناشرة (`author` / `creator` / `publisher` / `copyrightHolder`) مع `WebSite` و `ProfilePage` و `Person` (مع `alternateName: "مينا ياسر"` لربط البحث العربي والإنجليزي، وربط `worksFor` بـ `https://minovaenterprise.com/`, والصورة الشخصية، والهاتف، والبريد، والموقع الجغرافي).
+   - وسوم `meta` (`author`, `creator`, `publisher`) وروابط `<link rel="author">` و `<link rel="publisher">` و `og:see_also` تشير كلها رسمياً إلى `https://minovaenterprise.com/`.
 3. **الفهرسة والزحف (`Crawling & Indexing`):**
    - ملف `sitemap.xml` يتضمن رابط الصفحة مع وسوم فهرسة الصور (`xmlns:image`) للصورة الشخصية وبطاقة المعاينة.
    - ملف `robots.txt` يوجه العناكب مباشرة إلى خريطة الموقع، ووسوم `canonical` و `robots` (`max-image-preview:large`).
@@ -107,7 +110,8 @@ flowchart LR
 
 ---
 
-## خصوصية الكود
+## خصوصية الكود والشركة المطوِّرة
 
+- **تصميم وتطوير:** **[Minova Enterprise](https://minovaenterprise.com/)** — `https://minovaenterprise.com/`
 - هذا المستودع (`mina-digital-card-docs`) مخصص **للتوثيق العام وشرح الفكرة والمعمارية ومعاينة الشاشات فقط**.
 - الكود المصدري الكامل وملفات الإعداد والتشغيل محفوظة في مستودع خاص (**Private Repository**).
